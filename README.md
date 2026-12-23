@@ -8,7 +8,7 @@ Live site: **[sundaypause.com](https://sundaypause.com)**
 
 ## What SundayPause Builds
 
-### Invite Atelier — Animated Digital Wedding Invitations
+### SundayPause Atelier — Animated Digital Wedding Invitations
 - Interactive mobile-first digital invitations with scroll-driven editorial choreography
 - Custom **3D wax-seal envelope** & **35mm Filmstrip** reveals rendered in Blender
 - Live **Studio** customization with real-time preview, custom color palettes, and personalized guest links
@@ -29,5 +29,5 @@ Live site: **[sundaypause.com](https://sundaypause.com)**
 - **3D & Media Pipeline:** Blender, Python
 
 ## Links
-- Storefront & Invite Atelier: **[https://sundaypause.com](https://sundaypause.com)**
+- Storefront & SundayPause Atelier: **[https://sundaypause.com](https://sundaypause.com)**
 - Contact: `hello@sundaypause.studio`
