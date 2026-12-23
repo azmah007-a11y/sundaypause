@@ -30,4 +30,4 @@ Live site: **[sundaypause.com](https://sundaypause.com)**
 
 ## Links
 - Storefront & SundayPause Atelier: **[https://sundaypause.com](https://sundaypause.com)**
-- Contact: `hello@sundaypause.studio`
+- Contact: `hello@sundaypause.com`
